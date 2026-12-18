@@ -35,14 +35,14 @@
 ---
 
 ### 🚀 التقنيات والأدوات التي أستخدمها / Tech Stack:
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,javascript,py" alt="Tech Stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cs,cpp,c,java,python,rust,go,zig,ruby,swift,kotlin,dart,powershell,bash,linux,windows,github,git,vscode,visualstudio,docker,react,vue,angular,postgres,mongodb,redis,firebase,figma,photoshop,illustrator,blender,nodejs,mysql" alt="Tech Stack" />
 </p>
 
 ---
 
 ### 📊 إحصائيات حسابي على GitHub / GitHub Stats:
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=khalidaitSahall&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="Khalid's GitHub Stats" />
 </p>
 
