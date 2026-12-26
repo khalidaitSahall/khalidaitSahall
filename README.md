@@ -95,7 +95,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khalidaitSahall&show_icons=true&theme=radical&hide_border=true" alt="【entity-GitHub¦canonical_name=GitHub】 Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=khalidaitSahall&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
 </p>
 
 ---
